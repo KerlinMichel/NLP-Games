@@ -1,0 +1,21 @@
+{
+    "RED": 0,
+    "BLUE": 0,
+    "GREEN": 0,
+    "ORANGE": 0,
+
+    "APPLE": 1,
+    "PEAR": 1,
+    "MANGO": 1,
+    "GRAPE": 1,
+
+    "SUN": 2,
+    "MOON": 2,
+    "ATOM": 2,
+    "EYE": 2,
+
+    "YEW": 3,
+    "WON": 3,
+    "WEE": 3,
+    "WATT": 3
+}
